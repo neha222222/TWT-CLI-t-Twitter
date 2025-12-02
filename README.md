@@ -8,25 +8,25 @@ TWT is a command-line tool written in Go that allows you to post tweets to Twitt
 
 ### Pre-built Binaries
 
-Download the appropriate binary for your operating system from the [Releases](https://github.com/EuclidStellar/twitter-cli-golang/releases/tag/V1.0.2) page.
+Download the appropriate binary for your operating system from the [Releases](https://github.com/neha222222/TWT-CLI-t-Twitter/releases/tag/v1.0.3) page.
 
 #### Linux
 
 ```bash
-sudo curl -L -o /usr/local/bin/twt https://github.com/neha222222/twitter-cli-golang/releases/download/V1.0.2/twt_linux
+sudo curl -L -o /usr/local/bin/twt https://github.com/neha222222/TWT-CLI-t-Twitter/releases/tag/v1.0.3/twt_linux
 sudo chmod +x /usr/local/bin/twt
 ```
 
 #### macOS
 
 ```bash
-sudo curl -L -o /usr/local/bin/twt https://github.com/neha222222/twitter-cli-golang/releases/download/V1.0.2/twt_macos
+sudo curl -L -o /usr/local/bin/twt https://github.com/neha222222/TWT-CLI-t-Twitter/releases/tag/v1.0.3/twt_macos
 sudo chmod +x /usr/local/bin/twt
 ```
 
 #### Windows
 
-1. Download the `twt.exe` binary from the [Releases](https://github.com/neha2222222/twitter-cli-golang/releases/tag/V1.0.2) page and add it to your system's PATH.
+1. Download the `twt.exe` binary from the [Releases](https://github.com/neha222222/TWT-CLI-t-Twitter/releases/tag/v1.0.3) page and add it to your system's PATH.
 2. 2. Move the downloaded `twt.exe` file to a directory of your choice. For example, you can create a directory named `C:\twt` and move `twt.exe` there.
 3. Right-click on the Start button and select "System".
 4. In the System window, click on "Advanced system settings" on the left side.
